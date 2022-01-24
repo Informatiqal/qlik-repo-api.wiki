@@ -5,4 +5,4 @@
 - [Authentication](https://github.com/Informatiqal/qlik-repo-api/wiki/Authentication)
 - [Methods usage](https://github.com/Informatiqal/qlik-repo-api/wiki/MethodsUsage)
 - [Filtering](https://github.com/Informatiqal/qlik-repo-api/wiki/Filtering)
-- [Generic method](https://github.com/Informatiqal/qlik-repo-api/wiki/GenericMethod)
+- [Generic client](https://github.com/Informatiqal/qlik-repo-api/wiki/GenericClient)
