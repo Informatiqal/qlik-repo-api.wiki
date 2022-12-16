@@ -1,3 +1,5 @@
+# Filtering
+
 (Almost) all objects expose `getFilter({filter: "..."})` method.
 
 The `filter` value is passed as-it-is to the Qlik Repository API.

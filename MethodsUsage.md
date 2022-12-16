@@ -1,3 +1,5 @@
+# Methods usage
+
 ## List of all methods and parameters can be found at the [developer documentation](https://informatiqal.github.io/qlik-repo-api/modules.html) site
 
 ---

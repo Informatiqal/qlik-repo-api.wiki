@@ -1,3 +1,5 @@
+# Authentication
+
 In the background `qlik-repo-api` is using another `Informatiqal` package ([qlik-rest-api](https://github.com/Informatiqal/qlik-rest-api)) to communicate with Qlik Sense. For this reason the authentication have to be provided in the same manner.
 
 **For details explanation please have a look at [qlik-rest-api authentication methods](https://github.com/Informatiqal/qlik-rest-api/wiki/Authentication)**

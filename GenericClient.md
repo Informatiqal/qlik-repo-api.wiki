@@ -1,3 +1,5 @@
+# Generic client
+
 When interacting with Repository API sometimes there is a need to access url which is not actually part of the Repository API endpoints. For this reason
 `qlik-repo-api` also expose `genericClient` method.
 

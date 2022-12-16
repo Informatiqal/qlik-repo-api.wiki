@@ -1,3 +1,5 @@
+# Custom properties
+
 When updating custom properties the values should be provided in `name=value` format.
 
 For example if in QMC there is a custom property named `Department` and the values for it are `Sales`, and `Development`. Then if we have to add these values to a Stream (for example) the code will be:
@@ -12,7 +14,7 @@ await myStream.update({
 
 We can add multiple custom properties in the same request/update and they should follow the same pattern.
 
-### Appending values
+## Appending values
 
 By default `qlik-repo-api` will overwrite the existing custom properties with the provided ones. The `update()` method accepts optional `options` object where we can control if the values should be overwritten (default) or added/appended to the existing ones.
 
